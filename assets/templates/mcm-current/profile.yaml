@@ -1,0 +1,14 @@
+profile_id: "mcm-current"
+profile_name: "MCM/ICM当届正式提交档案"
+formal_language: "正式稿按COMAP当届规则，当前默认英文；控制与审计记录为中文"
+paper_size: "Letter"
+summary_first_page: true
+toc_policy: "允许或鼓励时可用，并计入总页数"
+minimum_body_font_pt: 12
+body_font: "Times New Roman或兼容衬线字体"
+heading_font: "与正文协调的粗体衬线/无衬线字体"
+page_limit: "按COMAP当届规则核验，当前默认全件25页"
+header_policy: "队伍控制号与页码，不泄露个人身份"
+required_delivery: ["正式PDF", "Summary Sheet", "题目要求的memo/letter", "参考文献与附录", "当届要求的AI使用报告"]
+official_rule_status: "每次任务必须重新核验"
+template_role: "官方模板不可用时的结构演示，正式提交优先使用COMAP官方模板"

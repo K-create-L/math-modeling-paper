@@ -1,0 +1,14 @@
+profile_id: "cn-multitask-custom"
+profile_name: "中文多任务竞赛自定义档案"
+formal_language: "中文"
+paper_size: "由官方或用户模板决定"
+summary_first_page: true
+toc_policy: "由官方或用户决定"
+minimum_body_font_pt: "由模板决定"
+body_font: "优先复用用户模板；无模板时使用宋体"
+heading_font: "优先复用用户模板；无模板时使用黑体"
+page_limit: "按当届规则核验"
+header_policy: "竞赛名、题号、参赛编号与匿名要求"
+required_delivery: ["PDF", "题目要求的简报/建议/信件", "支撑材料"]
+official_rule_status: "每次任务必须重新核验"
+template_role: "用户模板不存在时的多任务起点"

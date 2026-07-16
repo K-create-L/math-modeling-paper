@@ -1,0 +1,4 @@
+interface:
+  display_name: "数学建模竞赛研究与获奖级论文"
+  short_description: "目标锁定、持续攻关、独立盲审与获奖级论文交付"
+  default_prompt: "使用 $math-modeling-paper 锁定国奖目标，遇到失败返回前序阶段继续修复，并以无历史独立审阅完成盲审后再交付论文。"

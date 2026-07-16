@@ -1,0 +1,50 @@
+﻿# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Sensitive configuration
+.env
+.env.*
+credentials.json
+secrets.json
+*.key
+*.pem
+id_rsa
+id_ed25519
+
+# Build and temporary files
+build/
+dist/
+*.egg-info/
+*.log
+*.tmp
+*.bak
+
+# LaTeX temporary files
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.xdv
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

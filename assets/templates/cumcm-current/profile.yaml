@@ -1,0 +1,14 @@
+profile_id: "cumcm-current"
+profile_name: "全国大学生数学建模竞赛当届中文档案"
+formal_language: "中文"
+paper_size: "A4"
+summary_first_page: true
+toc_policy: "禁止，除非当届官方规则改变"
+minimum_body_font_pt: 12
+body_font: "宋体或思源宋体"
+heading_font: "黑体"
+page_limit: "按当届官方规则核验"
+header_policy: "按当届官方匿名与编号要求"
+required_delivery: ["PDF", "支撑材料清单", "代码或代码说明", "当届要求的附件"]
+official_rule_status: "每次任务必须重新核验"
+template_role: "无用户官方模板时的保守起点"

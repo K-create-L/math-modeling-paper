@@ -1,0 +1,27 @@
+figure.figsize: 6.4, 4.0
+figure.dpi: 120
+savefig.dpi: 300
+savefig.bbox: tight
+savefig.pad_inches: 0.06
+font.size: 9.5
+axes.titlesize: 11
+axes.labelsize: 9.5
+axes.titleweight: semibold
+axes.spines.top: False
+axes.spines.right: False
+axes.linewidth: 0.8
+axes.grid: False
+axes.axisbelow: True
+xtick.labelsize: 8.5
+ytick.labelsize: 8.5
+xtick.direction: out
+ytick.direction: out
+legend.fontsize: 8.5
+legend.frameon: False
+lines.linewidth: 1.6
+lines.markersize: 4.5
+grid.color: 0.72
+grid.linewidth: 0.55
+grid.alpha: 0.28
+pdf.fonttype: 42
+ps.fonttype: 42

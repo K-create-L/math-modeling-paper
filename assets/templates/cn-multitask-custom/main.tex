@@ -1,0 +1,43 @@
+\documentclass{cumcmthesis}
+
+% 中文多任务档案。目录和应用交付页是否保留，必须服从官方或用户模板。
+\usepackage{amsmath,amssymb,booktabs,tabularx,longtable,graphicx,fancyhdr}
+\newcommand{\questionconclusion}[1]{\begin{quote}\noindent\textbf{实验/本问结论：}#1\end{quote}}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{竞赛名称与题号}
+\fancyhead[R]{\thepage}
+
+\begin{document}
+\thispagestyle{empty}
+\begin{center}
+{\zihao{4}\heiti 竞赛名称\par}
+\vspace{0.4em}
+{\zihao{2}\heiti 论文题目\par}
+\end{center}
+
+\begin{abstract}
+按题号写“答案—方法—关键数—验证/边界”。
+\keywords{题目对象；主框架；验证；决策}
+\end{abstract}
+
+% 只有官方或用户允许时才取消下一行注释。
+% \tableofcontents\clearpage
+\setcounter{page}{1}
+\song
+
+\section{任务界定、数据与总体路线}
+
+\section{问题一}
+\subsection{问题分析与模型选择}
+\subsection{模型、结果与验证}
+\questionconclusion{直接回答问题一。}
+
+\section{问题二及后续问题}
+
+\section{面向目标读者的应用建议}
+% 若题目要求简报、政策、信件或路线图，在此插入独立成品页并使用统一结果键。
+
+\section{模型评价与适用边界}
+\end{document}

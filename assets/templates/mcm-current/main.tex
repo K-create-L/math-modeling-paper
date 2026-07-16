@@ -1,0 +1,56 @@
+\documentclass[12pt,letterpaper]{article}
+
+% MCM/ICM结构演示。正式提交优先替换为COMAP当届官方模板。
+% 控制说明使用中文；下列占位正文使用英文以符合正式稿默认语言。
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}
+\else
+  \usepackage{fontspec}
+  \setmainfont{Times New Roman}
+\fi
+\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,tabularx,graphicx,fancyhdr}
+\usepackage[hidelinks]{hyperref}
+
+\newcommand{\teamnumber}{0000000}
+\newcommand{\problemchosen}{X}
+\pagestyle{fancy}
+\setlength{\headheight}{15pt}
+\fancyhf{}
+\fancyhead[L]{Team \teamnumber}
+\fancyhead[R]{Page \thepage}
+
+\begin{document}
+\thispagestyle{fancy}
+\begin{center}
+\begin{tabular}{lll}
+Problem Chosen & Team Control Number & Summary Sheet\\
+\textbf{\problemchosen} & \textbf{\teamnumber} & MCM/ICM
+\end{tabular}
+
+\vspace{1em}
+{\Large\bfseries Answer-Oriented Paper Title\par}
+\end{center}
+
+\section*{Summary}
+State the overall answer first. Use one scannable paragraph per major task: answer, method, one or two key values, validation, and scope. Remove all Chinese control comments and placeholder text from the formal submission.
+
+\textbf{Keywords:} problem object; main mechanism; validation; decision
+\clearpage
+
+% 仅在当届规则和页数预算允许时启用目录。
+% \tableofcontents\clearpage
+
+\section{Problem Interpretation and Roadmap}
+\section{Shared Data, Assumptions, and Evaluation Protocol}
+\section{Task 1: Replace with an Answer-Oriented Heading}
+\subsection{Insight and Model Choice}
+\subsection{Model, Results, and Validation}
+\subsection{Task 1 Conclusion}
+\section{Remaining Tasks}
+\section{Recommendations and Limitations}
+\section{Required Memo or Letter}
+\section{References}
+
+\end{document}

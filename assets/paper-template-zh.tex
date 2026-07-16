@@ -1,0 +1,145 @@
+\documentclass{cumcmthesis}
+
+% 全中文竞赛工作底稿。正式提交前必须按竞赛档案切换到 assets/templates/ 中的对应模板。
+\usepackage{amsmath,amssymb,booktabs,tabularx,longtable,array,graphicx,xcolor,enumitem}
+\usepackage{listings}
+\usepackage{float}
+
+\newcommand{\draftnote}[1]{\par\noindent\textcolor{gray}{\textbf{成稿前删除：}#1}\par}
+\newcommand{\evidence}[1]{\textsuperscript{\textcolor{gray}{[证据：#1]}}}
+\newcommand{\questionconclusion}[1]{%
+  \begin{quote}\noindent\textbf{本问结论：}#1\end{quote}}
+
+\lstset{
+  language=Python,
+  basicstyle=\zihao{5}\ttfamily,
+  commentstyle=\color{green!45!black},
+  numbers=left,
+  numberstyle=\zihao{-5}\ttfamily,
+  frame=single,
+  breaklines=true,
+  showstringspaces=false
+}
+
+\begin{document}
+\thispagestyle{empty}
+
+\begin{center}
+  {\zihao{2}\heiti 数学建模竞赛论文题目\par}
+\end{center}
+
+\begin{abstract}
+\draftnote{摘要最后写。按主要问题分成可扫描段落，先给答案，再给方法、关键数和验证/边界；所有数字引用统一结果键。}
+
+\textbf{针对问题一，}写明实质答案、选择该方法的理由、1至2个关键数和验证边界。
+
+\textbf{针对问题二，}继续按“答案—方法—证据—边界”组织，不写内部路径、哈希和零基索引。
+
+\keywords{题目对象；核心机制；决策方法；验证方式}
+\end{abstract}
+
+\setcounter{page}{1}
+\song
+
+\section{任务界定与总体思路}
+
+\subsection{必答任务与问题依赖}
+
+\draftnote{用表格或简洁示意说明每个题目动词、输入、输出、验证和交付物，不复制题面。}
+
+\begin{table}[htbp]
+\centering
+\caption{各子问题的答案目标、方法与验证}
+\label{tab:task-map}
+\begin{tabularx}{\textwidth}{cXXX}
+\toprule
+问题 & 实质答案目标 & 主方法及选择理由 & 核心验证 \\
+\midrule
+一 & 待替换 & 待替换 & 待替换 \\
+二 & 待替换 & 待替换 & 待替换 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{总体技术路线}
+
+\draftnote{插入真正的矢量问题—数据—模型—验证—产出图，而不是一行方框箭头。}
+
+\section{数据、假设与评价协议}
+
+\subsection{数据来源与质量审计}
+
+\draftnote{只保留会改变模型决策的数据问题；完整字典、散列和路径放电子材料。说明预处理是否只在训练折拟合。}
+
+\subsection{必要假设与符号}
+
+\begin{table}[htbp]
+\centering
+\caption{主要符号、单位与来源}
+\label{tab:symbols}
+\begin{tabularx}{\textwidth}{cXX}
+\toprule
+符号 & 含义与单位 & 来源或取值依据 \\
+\midrule
+$x$ & 决策变量（按题目替换） & 模型定义 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\draftnote{每条假设写依据、结构影响、检验方式和失效风险；基线、划分、指标、容差和稳健性方案在看主结果前确定。}
+
+\section{问题一：用答案导向的标题替换}
+
+\subsection{问题洞察与模型选择}
+
+\draftnote{先写本问真正困难和为什么选择该模型，再给方法名。}
+
+\subsection{模型建立与求解}
+
+为表达题目中的机制或约束，先说明公式所解决的建模需要，再给出数学形式。例如
+\begin{equation}
+  \min_{x\in\mathcal{X}} C(x)+\lambda R(x),
+  \label{eq:example}
+\end{equation}
+其中$C(x)$与$R(x)$必须替换为题目对应的量和单位。式\eqref{eq:example}之后解释参数来源、约束作用、边界退化和可验证结论。
+
+\subsection{结果、验证与解释}
+
+\draftnote{第一句直接回答本问；随后写相对谁、变化多大、为何发生、是否稳定和决策含义。至少给出与主张匹配的基线或独立验证。}
+
+\begin{table}[htbp]
+\centering
+\caption{问题一主模型与同协议基线的关键比较}
+\label{tab:q1-results}
+\begin{tabular}{lccc}
+\toprule
+方案 & 主指标（单位） & 不确定性/稳定性 & 运行代价 \\
+\midrule
+基线 & -- & -- & -- \\
+主模型 & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\questionconclusion{逐字回答问题一的题目动词，给出最终答案、限制对象和适用边界。}
+
+\section{问题二及后续问题}
+
+\draftnote{复制“洞察—模型—结果—验证—本问结论”的逻辑，不机械复制文字。共享协议不重复。}
+
+\section{总体评价、应用建议与适用边界}
+
+\draftnote{把各问结果组合成可执行建议；若题目要求策略卡、简报、备忘录或信件，生成独立页面并共用结果键。结论不再重复摘要数字串。}
+
+\IfFileExists{reference.bib}{
+  \bibliographystyle{gbt7714-numerical}
+  \bibliography{reference}
+}{}
+
+\begin{appendices}
+\section{复现材料与运行命令}
+
+\draftnote{列出代码、数据字典、文献矩阵、证据清单、关键输出、命令、验证状态和未解决限制。代码注释说明建模意义。}
+\end{appendices}
+
+\end{document}

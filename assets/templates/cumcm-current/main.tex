@@ -1,0 +1,56 @@
+\documentclass{cumcmthesis}
+
+% 国赛当届中文档案。使用前把本技能根目录 assets/cumcmthesis.cls 复制到项目论文目录。
+\usepackage{amsmath,amssymb,booktabs,tabularx,longtable,graphicx,enumitem}
+\newcommand{\questionconclusion}[1]{\begin{quote}\noindent\textbf{本问结论：}#1\end{quote}}
+
+\begin{document}
+\thispagestyle{empty}
+
+\begin{center}
+{\zihao{2}\heiti 论文题目（按语义短语断行）\par}
+\end{center}
+
+\begin{abstract}
+\textbf{总体思路：}用一句话交代对象、核心矛盾、数据范围和统一主线。
+
+\textbf{针对问题一，}先写实质答案，再写方法、关键数和验证/边界。
+
+\textbf{针对问题二，}继续逐问交卷；删除全部示例文字后再提交。
+
+\keywords{题目对象；核心机制；决策方法；验证方式}
+\end{abstract}
+
+\setcounter{page}{1}
+\song
+
+% 当前档案默认不设目录；若当届官方规则改变，先更新 profile.yaml 和校验脚本。
+\section{问题重述与总体分析}
+\subsection{必答任务与问题依赖}
+\subsection{总体技术路线}
+
+\section{数据、假设与评价协议}
+\subsection{数据来源与质量审计}
+\subsection{必要假设、符号与预承诺协议}
+
+\section{问题一：用实质答案导向的标题替换}
+\subsection{问题洞察与模型选择}
+\subsection{模型建立与求解}
+\subsection{结果、验证与解释}
+\questionconclusion{给出最终答案、限制对象和适用边界。}
+
+\section{问题二及后续问题}
+% 按“洞察—模型—结果—验证—本问结论”展开，共享内容不重复。
+
+\section{总体评价、建议与适用边界}
+
+\begin{thebibliography}{99}
+\bibitem{sample} 参考文献元数据保持来源语言；本条必须替换或删除。
+\end{thebibliography}
+
+\begin{appendices}
+\section{支撑材料清单与复现说明}
+列出当届要求的代码、数据输出、运行命令、证据清单和限制。
+\end{appendices}
+
+\end{document}
